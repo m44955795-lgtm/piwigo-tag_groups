@@ -23,3 +23,6 @@
 $lang['show tag groups'] = 'etiket grubunu göster';
 $lang['Hide'] = 'Gizle';
 $lang['See more'] = 'Daha fazlasını gör';
+$lang['General'] = 'genel';
+$lang['Show group filters on the tags page'] = 'Etiketler sayfasında grup filtrelerini göster';
+$lang['Show tag groups as separate fields'] = 'Etiket gruplarını ayrı alanlar olarak göster';
